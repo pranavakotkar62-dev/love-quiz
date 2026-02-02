@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Love Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+
+  <main class="wrap">
+    <div class="panel">
+      <div class="top">
+        <div class="bar">
+          <div id="barFill" class="barFill"></div>
+        </div>
+        <div id="counter" class="counter">question 0 of 4</div>
+      </div>
+
+      <section id="startScreen" class="screen active">
+        <h1 class="title">ready to play, my love?</h1>
+        <p class="sub">you’ll get one question at a time.<br/>answer from your heart 💞</p>
+        <button id="startBtn" class="btn big">start game ❤️</button>
+      </section>
+
+      <section id="quizScreen" class="screen">
+        <h2 id="qText" class="qTitle">question</h2>
+        <div id="opts" class="opts"></div>
+        <button id="nextBtn" class="btn big" disabled>next ➜</button>
+      </section>
+
+      <section id="resultScreen" class="screen">
+        <h2 class="title">your love meter result 💘</h2>
+        <div class="meter">
+          <div id="meterFill" class="meterFill"></div>
+        </div>
+        <div id="resultLines" class="lines"></div>
+        <div id="finalCard" class="finalCard"></div>
+        <button id="restartBtn" class="btn">play again</button>
+      </section>
+    </div>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modalCard">
+      <div id="modalHead" class="modalHead">oops…</div>
+      <div id="modalBody" class="modalBody"></div>
+      <div id="modalBtns" class="modalBtns"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
